@@ -126,6 +126,7 @@ jobs:
         if: steps.verify.outputs.verified == 'true'
         # language=bash
         run: |
+          git status
           git add ${{ matrix.operator }}
           git commit -m "[${{ matrix.operator }}] Automatic weekly submodule update
 
